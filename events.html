@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="View upcoming CIS Club events and filter by category">
+    <title>Events - CIS Club</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <!-- Navigation -->
+    <header>
+        <nav class="navbar">
+            <div class="container">
+                <div class="nav-brand">
+                    <img src="CIS_Club_logo.png" alt="CIS Club Logo" class="logo">
+                    <span class="brand-text">CIS Club</span>
+                </div>
+                <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+                <ul class="nav-menu">
+                    <li><a href="index.html"><i class="fas fa-home"></i> Home</a></li>
+                    <li><a href="about.html"><i class="fas fa-info-circle"></i> About</a></li>
+                    <li><a href="events.html" class="active"><i class="fas fa-calendar-alt"></i> Events</a></li>
+                    <li><a href="join.html"><i class="fas fa-user-plus"></i> Join</a></li>
+                    <li><a href="resources.html"><i class="fas fa-book"></i> Resources</a></li>
+                    <li><a href="gallery.html"><i class="fas fa-images"></i> Gallery</a></li>
+                    <li><a href="contact.html"><i class="fas fa-envelope"></i> Contact</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1>Upcoming Events</h1>
+            <p>Join us for workshops, hackathons, tech talks, and networking events</p>
+        </div>
+    </section>
+
+    <!-- Event Filters -->
+    <section class="event-filters">
+        <div class="container">
+            <div class="filter-controls">
+                <h3>Filter Events by Category:</h3>
+                <div class="filter-buttons">
+                    <input type="radio" id="filter-all" name="event-filter" value="all" checked class="filter-radio">
+                    <label for="filter-all" class="filter-btn active">All Events</label>
+                    
+                    <input type="radio" id="filter-workshop" name="event-filter" value="workshop" class="filter-radio">
+                    <label for="filter-workshop" class="filter-btn"><i class="fas fa-tools"></i> Workshop</label>
+                    
+                    <input type="radio" id="filter-hackathon" name="event-filter" value="hackathon" class="filter-radio">
+                    <label for="filter-hackathon" class="filter-btn"><i class="fas fa-code"></i> Hackathon</label>
+                    
+                    <input type="radio" id="filter-talk" name="event-filter" value="talk" class="filter-radio">
+                    <label for="filter-talk" class="filter-btn"><i class="fas fa-microphone"></i> Tech Talk</label>
+                    
+                    <input type="radio" id="filter-networking" name="event-filter" value="networking" class="filter-radio">
+                    <label for="filter-networking" class="filter-btn"><i class="fas fa-handshake"></i> Networking</label>
+                    
+                    <input type="radio" id="filter-competition" name="event-filter" value="competition" class="filter-radio">
+                    <label for="filter-competition" class="filter-btn"><i class="fas fa-trophy"></i> Competition</label>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Events Grid -->
+    <section class="events-section">
+        <div class="container">
+            <div class="events-grid">
+                <!-- Event cards -->
+                <article class="event-card" data-category="workshop">
+                    <div class="event-image">
+                        <img src="All image/Ai Fest.jpg" alt="AI Fest Workshop">
+                    </div>
+                    <div class="event-content">
+                        <span class="event-category">Workshop</span>
+                        <h3>AI Fest 2024</h3>
+                        <p class="event-date"><i class="fas fa-calendar"></i> March 15, 2024</p>
+                        <p class="event-time"><i class="fas fa-clock"></i> 9:00 AM - 5:00 PM</p>
+                        <p class="event-location"><i class="fas fa-map-marker-alt"></i> Main Auditorium</p>
+                        <p>Join us for an exciting day of AI workshops, talks from industry experts, and hands-on
+                            projects.</p>
+                        <a href="event-detail.html" class="btn btn-secondary">View Details</a>
+                    </div>
+                </article>
+
+                <article class="event-card" data-category="hackathon">
+                    <div class="event-image">
+                        <img src="All image/main1.jpg" alt="Spring Hackathon">
+                    </div>
+                    <div class="event-content">
+                        <span class="event-category">Hackathon</span>
+                        <h3>Spring Hackathon 2024</h3>
+                        <p class="event-date"><i class="fas fa-calendar"></i> April 20-21, 2024</p>
+                        <p class="event-time"><i class="fas fa-clock"></i> 24 Hours</p>
+                        <p class="event-location"><i class="fas fa-map-marker-alt"></i> Tech Lab</p>
+                        <p>Build innovative solutions in 24 hours. Prizes for top teams!</p>
+                        <a href="event-detail.html" class="btn btn-secondary">View Details</a>
+                    </div>
+                </article>
+
+                <article class="event-card" data-category="talk">
+                    <div class="event-image">
+                        <img src="All image/main2.jpg" alt="Cloud Computing Talk">
+                    </div>
+                    <div class="event-content">
+                        <span class="event-category">Tech Talk</span>
+                        <h3>Cloud Computing Essentials</h3>
+                        <p class="event-date"><i class="fas fa-calendar"></i> March 22, 2024</p>
+                        <p class="event-time"><i class="fas fa-clock"></i> 2:00 PM - 4:00 PM</p>
+                        <p class="event-location"><i class="fas fa-map-marker-alt"></i> Room 301</p>
+                        <p>Learn about AWS, Azure, and Google Cloud from industry professionals.</p>
+                        <a href="event-detail.html" class="btn btn-secondary">View Details</a>
+                    </div>
+                </article>
+
+                <article class="event-card" data-category="networking">
+                    <div class="event-image">
+                        <img src="All image/main3.jpg" alt="Networking Event">
+                    </div>
+                    <div class="event-content">
+                        <span class="event-category">Networking</span>
+                        <h3>Industry Networking Night</h3>
+                        <p class="event-date"><i class="fas fa-calendar"></i> March 28, 2024</p>
+                        <p class="event-time"><i class="fas fa-clock"></i> 6:00 PM - 8:00 PM</p>
+                        <p class="event-location"><i class="fas fa-map-marker-alt"></i> Conference Hall</p>
+                        <p>Connect with professionals from leading tech companies and explore career opportunities.</p>
+                        <a href="event-detail.html" class="btn btn-secondary">View Details</a>
+                    </div>
+                </article>
+
+                <article class="event-card" data-category="workshop">
+                    <div class="event-image">
+                        <img src="All image/main4.sport.jpg" alt="Web Development Workshop">
+                    </div>
+                    <div class="event-content">
+                        <span class="event-category">Workshop</span>
+                        <h3>Full Stack Web Development</h3>
+                        <p class="event-date"><i class="fas fa-calendar"></i> April 5, 2024</p>
+                        <p class="event-time"><i class="fas fa-clock"></i> 10:00 AM - 3:00 PM</p>
+                        <p class="event-location"><i class="fas fa-map-marker-alt"></i> Computer Lab</p>
+                        <p>Hands-on workshop covering React, Node.js, and database integration.</p>
+                        <a href="event-detail.html" class="btn btn-secondary">View Details</a>
+                    </div>
+                </article>
+
+                <article class="event-card" data-category="competition">
+                    <div class="event-image">
+                        <img src="All image/main5.sport.jpg" alt="Coding Competition">
+                    </div>
+                    <div class="event-content">
+                        <span class="event-category">Competition</span>
+                        <h3>Annual Coding Challenge</h3>
+                        <p class="event-date"><i class="fas fa-calendar"></i> April 12, 2024</p>
+                        <p class="event-time"><i class="fas fa-clock"></i> 1:00 PM - 5:00 PM</p>
+                        <p class="event-location"><i class="fas fa-map-marker-alt"></i> Online</p>
+                        <p>Test your problem-solving skills in our annual coding competition. Multiple difficulty
+                            levels.</p>
+                        <a href="event-detail.html" class="btn btn-secondary">View Details</a>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>CIS Club</h3>
+                    <p>Empowering students through technology and innovation.</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="events.html">Events</a></li>
+                        <li><a href="join.html">Join</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Resources</h3>
+                    <ul>
+                        <li><a href="resources.html">Projects</a></li>
+                        <li><a href="gallery.html">Gallery</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Connect</h3>
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 CIS Club. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scroll to Top Button -->
+    <button class="scroll-top" aria-label="Scroll to top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script src="app.js"></script>
+</body>
+
+</html>

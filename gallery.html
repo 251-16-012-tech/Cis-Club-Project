@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="View photos from CIS Club events and activities">
+    <title>Gallery - CIS Club</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <header>
+        <nav class="navbar">
+            <div class="container">
+                <div class="nav-brand">
+                    <img src="CIS_Club_logo.png" alt="CIS Club Logo" class="logo">
+                    <span class="brand-text">CIS Club</span>
+                </div>
+                <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+                <ul class="nav-menu">
+                    <li><a href="index.html"><i class="fas fa-home"></i> Home</a></li>
+                    <li><a href="about.html"><i class="fas fa-info-circle"></i> About</a></li>
+                    <li><a href="events.html"><i class="fas fa-calendar-alt"></i> Events</a></li>
+                    <li><a href="join.html"><i class="fas fa-user-plus"></i> Join</a></li>
+                    <li><a href="resources.html"><i class="fas fa-book"></i> Resources</a></li>
+                    <li><a href="gallery.html" class="active"><i class="fas fa-images"></i> Gallery</a></li>
+                    <li><a href="contact.html"><i class="fas fa-envelope"></i> Contact</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1>Photo Gallery</h1>
+            <p>Memories from our events, workshops, and activities</p>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="gallery-section">
+        <div class="container">
+            <div class="gallery-grid" id="gallery-grid">
+                <div class="gallery-item">
+                    <img src="All image/g1.jpg" alt="CIS Club Event Photo 1" data-index="0">
+                </div>
+                <div class="gallery-item">
+                    <img src="All image/g2.jpg" alt="CIS Club Event Photo 2" data-index="1">
+                </div>
+                <div class="gallery-item">
+                    <img src="All image/g3.jpg" alt="CIS Club Event Photo 3" data-index="2">
+                </div>
+                <div class="gallery-item">
+                    <img src="All image/g4.jpg" alt="CIS Club Event Photo 4" data-index="3">
+                </div>
+                <div class="gallery-item">
+                    <img src="All image/g5.jpg" alt="CIS Club Event Photo 5" data-index="4">
+                </div>
+                <div class="gallery-item">
+                    <img src="All image/g6.jpg" alt="CIS Club Event Photo 6" data-index="5">
+                </div>
+                <div class="gallery-item">
+                    <img src="All image/g7.jpg" alt="CIS Club Event Photo 7" data-index="6">
+                </div>
+                <div class="gallery-item">
+                    <img src="All image/g8.jpg" alt="CIS Club Event Photo 8" data-index="7">
+                </div>
+                <div class="gallery-item">
+                    <img src="All image/g9.jpg" alt="CIS Club Event Photo 9" data-index="8">
+                </div>
+                <div class="gallery-item">
+                    <img src="All image/g10.jpg" alt="CIS Club Event Photo 10" data-index="9">
+                </div>
+                <div class="gallery-item">
+                    <img src="All image/g11.jpg" alt="CIS Club Event Photo 11" data-index="10">
+                </div>
+                <div class="gallery-item">
+                    <img src="All image/g12.jpg" alt="CIS Club Event Photo 12" data-index="11">
+                </div>
+                <div class="gallery-item">
+                    <img src="All image/g13.jpg" alt="CIS Club Event Photo 13" data-index="12">
+                </div>
+                <div class="gallery-item">
+                    <img src="All image/g14.jpg" alt="CIS Club Event Photo 14" data-index="13">
+                </div>
+                <div class="gallery-item">
+                    <img src="All image/A1.JPG" alt="CIS Club Activity Photo 1" data-index="14">
+                </div>
+                <div class="gallery-item">
+                    <img src="All image/a2.JPG" alt="CIS Club Activity Photo 2" data-index="15">
+                </div>
+                <div class="gallery-item">
+                    <img src="All image/a3.JPG" alt="CIS Club Activity Photo 3" data-index="16">
+                </div>
+                <div class="gallery-item">
+                    <img src="All image/a4.JPG" alt="CIS Club Activity Photo 4" data-index="17">
+                </div>
+                <div class="gallery-item">
+                    <img src="All image/a5.JPG" alt="CIS Club Activity Photo 5" data-index="18">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Lightbox Modal -->
+    <div class="lightbox" id="lightbox" role="dialog" aria-label="Image lightbox" aria-hidden="true">
+        <button class="lightbox-close" aria-label="Close lightbox">
+            <i class="fas fa-times"></i>
+        </button>
+        <button class="lightbox-prev" aria-label="Previous image">
+            <i class="fas fa-chevron-left"></i>
+        </button>
+        <button class="lightbox-next" aria-label="Next image">
+            <i class="fas fa-chevron-right"></i>
+        </button>
+        <div class="lightbox-content">
+            <img src="" alt="" id="lightbox-image">
+            <div class="lightbox-caption">
+                <span id="lightbox-caption"></span>
+                <span id="lightbox-counter"></span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>CIS Club</h3>
+                    <p>Empowering students through technology and innovation.</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="events.html">Events</a></li>
+                        <li><a href="join.html">Join</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Resources</h3>
+                    <ul>
+                        <li><a href="resources.html">Projects</a></li>
+                        <li><a href="gallery.html">Gallery</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Connect</h3>
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 CIS Club. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scroll to Top Button -->
+    <button class="scroll-top" aria-label="Scroll to top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script src="app.js"></script>
+</body>
+</html>
+

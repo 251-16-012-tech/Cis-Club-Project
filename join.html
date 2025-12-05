@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Join CIS Club and become a member today">
+    <title>Join Us - CIS Club</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <header>
+        <nav class="navbar">
+            <div class="container">
+                <div class="nav-brand">
+                    <img src="CIS_Club_logo.png" alt="CIS Club Logo" class="logo">
+                    <span class="brand-text">CIS Club</span>
+                </div>
+                <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+                <ul class="nav-menu">
+                    <li><a href="index.html"><i class="fas fa-home"></i> Home</a></li>
+                    <li><a href="about.html"><i class="fas fa-info-circle"></i> About</a></li>
+                    <li><a href="events.html"><i class="fas fa-calendar-alt"></i> Events</a></li>
+                    <li><a href="join.html" class="active"><i class="fas fa-user-plus"></i> Join</a></li>
+                    <li><a href="resources.html"><i class="fas fa-book"></i> Resources</a></li>
+                    <li><a href="gallery.html"><i class="fas fa-images"></i> Gallery</a></li>
+                    <li><a href="contact.html"><i class="fas fa-envelope"></i> Contact</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1>Join CIS Club</h1>
+            <p>Become a member and unlock exclusive benefits</p>
+        </div>
+    </section>
+
+    <!-- Membership Benefits -->
+    <section class="benefits-section">
+        <div class="container">
+            <h2>Membership Benefits</h2>
+            <div class="benefits-grid">
+                <div class="benefit-card">
+                    <i class="fas fa-calendar-check"></i>
+                    <h3>Exclusive Events</h3>
+                    <p>Get priority access to workshops, hackathons, and networking events.</p>
+                </div>
+                <div class="benefit-card">
+                    <i class="fas fa-users"></i>
+                    <h3>Networking</h3>
+                    <p>Connect with industry professionals, alumni, and fellow students.</p>
+                </div>
+                <div class="benefit-card">
+                    <i class="fas fa-book-open"></i>
+                    <h3>Resources</h3>
+                    <p>Access to study materials, project templates, and learning resources.</p>
+                </div>
+                <div class="benefit-card">
+                    <i class="fas fa-briefcase"></i>
+                    <h3>Career Support</h3>
+                    <p>Resume reviews, interview prep, and internship opportunities.</p>
+                </div>
+                <div class="benefit-card">
+                    <i class="fas fa-trophy"></i>
+                    <h3>Competitions</h3>
+                    <p>Participate in coding challenges and tech competitions.</p>
+                </div>
+                <div class="benefit-card">
+                    <i class="fas fa-certificate"></i>
+                    <h3>Certificates</h3>
+                    <p>Earn certificates for completing workshops and events.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Join Form -->
+    <section class="join-form-section">
+        <div class="container">
+            <div class="form-container">
+                <h2>Membership Application</h2>
+                <form id="join-form" class="join-form" novalidate>
+                    <div class="form-group">
+                        <label for="first-name">First Name <span class="required">*</span></label>
+                        <input type="text" id="first-name" name="first-name" required aria-required="true">
+                        <span class="error-message" id="first-name-error"></span>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="last-name">Last Name <span class="required">*</span></label>
+                        <input type="text" id="last-name" name="last-name" required aria-required="true">
+                        <span class="error-message" id="last-name-error"></span>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Email Address <span class="required">*</span></label>
+                        <input type="email" id="email" name="email" required aria-required="true">
+                        <span class="error-message" id="email-error"></span>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="phone">Phone Number <span class="required">*</span></label>
+                        <input type="tel" id="phone" name="phone" required aria-required="true">
+                        <span class="error-message" id="phone-error"></span>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="student-id">Student ID <span class="required">*</span></label>
+                        <input type="text" id="student-id" name="student-id" required aria-required="true">
+                        <span class="error-message" id="student-id-error"></span>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="year">Academic Year <span class="required">*</span></label>
+                        <select id="year" name="year" required aria-required="true">
+                            <option value="">Select Year</option>
+                            <option value="freshman">Freshman</option>
+                            <option value="sophomore">Sophomore</option>
+                            <option value="junior">Junior</option>
+                            <option value="senior">Senior</option>
+                            <option value="graduate">Graduate</option>
+                        </select>
+                        <span class="error-message" id="year-error"></span>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="major">Major <span class="required">*</span></label>
+                        <input type="text" id="major" name="major" required aria-required="true">
+                        <span class="error-message" id="major-error"></span>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="dob">Date of Birth <span class="required">*</span></label>
+                        <input type="date" id="dob" name="dob" required aria-required="true">
+                        <span class="error-message" id="dob-error"></span>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Interests <span class="required">*</span></label>
+                        <div class="checkbox-group">
+                            <label class="checkbox-label">
+                                <input type="checkbox" name="interests" value="web-development" required>
+                                <span>Web Development</span>
+                            </label>
+                            <label class="checkbox-label">
+                                <input type="checkbox" name="interests" value="ai-ml">
+                                <span>AI & Machine Learning</span>
+                            </label>
+                            <label class="checkbox-label">
+                                <input type="checkbox" name="interests" value="cybersecurity">
+                                <span>Cybersecurity</span>
+                            </label>
+                            <label class="checkbox-label">
+                                <input type="checkbox" name="interests" value="data-science">
+                                <span>Data Science</span>
+                            </label>
+                            <label class="checkbox-label">
+                                <input type="checkbox" name="interests" value="mobile-dev">
+                                <span>Mobile Development</span>
+                            </label>
+                            <label class="checkbox-label">
+                                <input type="checkbox" name="interests" value="networking">
+                                <span>Networking</span>
+                            </label>
+                        </div>
+                        <span class="error-message" id="interests-error"></span>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Membership Type <span class="required">*</span></label>
+                        <div class="radio-group">
+                            <label class="radio-label">
+                                <input type="radio" name="membership-type" value="regular" required>
+                                <span>Regular Member (Free)</span>
+                            </label>
+                            <label class="radio-label">
+                                <input type="radio" name="membership-type" value="premium">
+                                <span>Premium Member ($25/year)</span>
+                            </label>
+                        </div>
+                        <span class="error-message" id="membership-type-error"></span>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="experience">Years of Programming Experience</label>
+                        <input type="number" id="experience" name="experience" min="0" max="10" value="0">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="motivation">Why do you want to join CIS Club? <span class="required">*</span></label>
+                        <textarea id="motivation" name="motivation" rows="5" required aria-required="true"></textarea>
+                        <span class="error-message" id="motivation-error"></span>
+                    </div>
+
+                    <div class="form-group">
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="terms" required aria-required="true">
+                            <span>I agree to the terms and conditions <span class="required">*</span></span>
+                        </label>
+                        <span class="error-message" id="terms-error"></span>
+                    </div>
+
+                    <div class="form-group">
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="newsletter">
+                            <span>Subscribe to our newsletter for updates</span>
+                        </label>
+                    </div>
+
+                    <div class="form-actions">
+                        <button type="submit" class="btn btn-primary">Submit Application</button>
+                        <button type="reset" class="btn btn-secondary">Reset Form</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>CIS Club</h3>
+                    <p>Empowering students through technology and innovation.</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="events.html">Events</a></li>
+                        <li><a href="join.html">Join</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Resources</h3>
+                    <ul>
+                        <li><a href="resources.html">Projects</a></li>
+                        <li><a href="gallery.html">Gallery</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Connect</h3>
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 CIS Club. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scroll to Top Button -->
+    <button class="scroll-top" aria-label="Scroll to top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script src="app.js"></script>
+</body>
+</html>
+
